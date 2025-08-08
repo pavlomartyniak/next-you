@@ -9,17 +9,38 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@emotion/react": "11",
+    "@emotion/styled": "11",
+    "@expo/vector-icons": "^14.1.0",
+    "@hookform/resolvers": "^5.1.1",
+    "@mui/icons-material": "5",
+    "@mui/material": "5",
+    "@react-native-community/masked-view": "^0.1.11",
+    "@react-navigation/native": "^7.1.14",
+    "@react-navigation/stack": "^7.4.2",
+    "expo-apple-authentication": "^7.2.4",
+    "expo-auth-session": "^6.2.1",
+    "framer-motion": "^12.23.0",
+    "next": "15.3.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "next": "15.3.4"
+    "react-hook-form": "^7.59.0",
+    "react-icons": "^5.5.0",
+    "react-native-dotenv": "^3.4.11",
+    "react-native-gesture-handler": "^2.27.2",
+    "react-native-reanimated": "^4.0.0",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-screens": "^4.13.1",
+    "react-native-svg": "^15.12.0",
+    "zod": "^3.25.71"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.3.4",
-    "@eslint/eslintrc": "^3"
+    "typescript": "^5"
   }
 }
